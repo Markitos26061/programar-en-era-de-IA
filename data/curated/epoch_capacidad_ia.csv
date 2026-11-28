@@ -1,0 +1,84 @@
+modelo,organizacion,fecha_lanzamiento,benchmark,valor
+gpt2-xl,OpenAI,2019-11-05,METR (minutos de tarea),0.1
+gpt-4-0314,OpenAI,2023-03-14,METR (minutos de tarea),5.4
+gpt-4-0314,OpenAI,2023-03-14,METR (minutos de tarea),4.0
+gpt-3.5-turbo-instruct,OpenAI,2023-09-18,METR (minutos de tarea),0.6
+gpt-4-1106-preview,OpenAI,2023-11-06,METR (minutos de tarea),4.0
+gpt-4-0125-preview,OpenAI,2024-01-25,METR (minutos de tarea),5.4
+claude-3-opus-20240229,Anthropic,2024-02-29,METR (minutos de tarea),4.0
+gpt-4-turbo-2024-04-09,OpenAI,2024-04-09,METR (minutos de tarea),3.7
+gpt-4-turbo-2024-04-09,OpenAI,2024-04-09,METR (minutos de tarea),6.6
+gpt-4o-2024-05-13,OpenAI,2024-05-13,METR (minutos de tarea),7.0
+gpt-4o-2024-05-13,OpenAI,2024-05-13,METR (minutos de tarea),9.2
+qwen2-72b-instruct,Alibaba,2024-06-07,METR (minutos de tarea),2.2
+claude-3-5-sonnet-20240620,Anthropic,2024-06-20,METR (minutos de tarea),11.4
+o1-preview-2024-09-12,OpenAI,2024-09-12,METR (minutos de tarea),20.3
+qwen2.5-72b-instruct,Alibaba,2024-09-19,METR (minutos de tarea),5.2
+claude-3-5-sonnet-20241022,Anthropic,2024-10-22,METR (minutos de tarea),20.5
+gpt-4o-2024-11-20,OpenAI,2024-11-20,SWE-bench Verified (% resuelto),31.0
+o1-2024-12-17_medium,OpenAI,2024-12-17,METR (minutos de tarea),38.8
+DeepSeek-V3,DeepSeek,2024-12-26,METR (minutos de tarea),18.5
+DeepSeek-R1,DeepSeek,2025-01-20,METR (minutos de tarea),26.9
+claude-3-7-sonnet-20250219,Anthropic,2025-02-24,METR (minutos de tarea),60.4
+claude-3-7-sonnet-20250219_16K,Anthropic,2025-02-24,METR (minutos de tarea),56.1
+claude-3-7-sonnet-20250219,Anthropic,2025-02-24,SWE-bench Verified (% resuelto),61.0
+DeepSeek-V3-0324,DeepSeek,2025-03-24,METR (minutos de tarea),23.1
+gpt-4.1-2025-04-14,OpenAI,2025-04-14,SWE-bench Verified (% resuelto),48.5
+o4-mini-2025-04-16_medium,OpenAI,2025-04-16,METR (minutos de tarea),76.5
+o3-2025-04-16_unknown,OpenAI,2025-04-16,METR (minutos de tarea),119.7
+o3-2025-04-16_medium,OpenAI,2025-04-16,METR (minutos de tarea),91.3
+o3-2025-04-16_medium,OpenAI,2025-04-16,SWE-bench Verified (% resuelto),62.3
+claude-opus-4-20250514,Anthropic,2025-05-22,SWE-bench Verified (% resuelto),70.7
+claude-opus-4-20250514_16K,Anthropic,2025-05-22,METR (minutos de tarea),85.6
+claude-opus-4-20250514_unknown,Anthropic,2025-05-22,METR (minutos de tarea),100.4
+claude-sonnet-4-20250514_16K,Anthropic,2025-05-22,METR (minutos de tarea),74.9
+DeepSeek-R1-0528,DeepSeek,2025-05-28,METR (minutos de tarea),31.2
+gemini-2.5-pro-preview-06-05,Google DeepMind,2025-06-05,METR (minutos de tarea),38.7
+gemini-2.5-pro,Google DeepMind,2025-06-17,SWE-bench Verified (% resuelto),57.6
+grok-4-0709,xAI,2025-07-09,METR (minutos de tarea),110.1
+claude-opus-4-1-20250805,Anthropic,2025-08-05,METR (minutos de tarea),100.5
+claude-opus-4-1-20250805,Anthropic,2025-08-05,SWE-bench Verified (% resuelto),73.3
+claude-opus-4-1-20250805_16K,Anthropic,2025-08-05,METR (minutos de tarea),113.7
+gpt-oss-120b,OpenAI,2025-08-05,METR (minutos de tarea),42.0
+gpt-5-2025-08-07_high,OpenAI,2025-08-07,SWE-bench Verified (% resuelto),73.6
+gpt-5-mini-2025-08-07_medium,OpenAI,2025-08-07,SWE-bench Verified (% resuelto),64.7
+gpt-5-2025-08-07_medium,OpenAI,2025-08-07,SWE-bench Verified (% resuelto),71.5
+gpt-5-2025-08-07_high,OpenAI,2025-08-07,METR (minutos de tarea),203.0
+gpt-5-2025-08-07_medium,OpenAI,2025-08-07,METR (minutos de tarea),137.3
+claude-sonnet-4-5-20250929,Anthropic,2025-09-29,SWE-bench Verified (% resuelto),71.3
+claude-sonnet-4-5-20250929_16K,Anthropic,2025-09-29,METR (minutos de tarea),121.9
+kimi-k2-thinking,Moonshot,2025-11-06,METR (minutos de tarea),54.2
+gpt-5.1-2025-11-13_high,OpenAI,2025-11-13,SWE-bench Verified (% resuelto),65.9
+gpt-5.1-2025-11-13_high,OpenAI,2025-11-13,SWE-bench Verified (% resuelto),68.0
+gemini-3-pro-preview,Google DeepMind,2025-11-18,METR (minutos de tarea),224.3
+gemini-3-pro-preview,Google DeepMind,2025-11-18,SWE-bench Verified (% resuelto),72.9
+gpt-5.1-codex-max,OpenAI,2025-11-19,METR (minutos de tarea),223.7
+claude-opus-4-5-20251101,Anthropic,2025-11-24,METR (minutos de tarea),293.0
+claude-opus-4-5-20251101,Anthropic,2025-11-24,SWE-bench Verified (% resuelto),76.7
+claude-opus-4-5-20251101_16K,Anthropic,2025-11-24,METR (minutos de tarea),288.9
+gpt-5.2-2025-12-11_high,OpenAI,2025-12-11,METR (minutos de tarea),352.2
+gpt-5.2-2025-12-11_high,OpenAI,2025-12-11,SWE-bench Verified (% resuelto),73.8
+gemini-3-flash-preview,Google DeepMind,2025-12-17,SWE-bench Verified (% resuelto),75.4
+kimi-k2.5,Moonshot,2026-01-27,SWE-bench Verified (% resuelto),73.8
+gpt-5.3-codex,OpenAI,2026-02-05,METR (minutos de tarea),349.5
+claude-opus-4-6_unknown,Anthropic,2026-02-05,METR (minutos de tarea),718.8
+claude-opus-4-6,Anthropic,2026-02-05,SWE-bench Verified (% resuelto),75.6
+claude-opus-4-6,Anthropic,2026-02-05,SWE-bench Verified (% resuelto),78.7
+gpt-5.3-codex_high,OpenAI,2026-02-05,SWE-bench Verified (% resuelto),74.8
+glm-5,Z.ai (Zhipu AI),2026-02-11,SWE-bench Verified (% resuelto),72.1
+claude-sonnet-4-6,Anthropic,2026-02-17,SWE-bench Verified (% resuelto),75.2
+gemini-3.1-pro-preview,Google DeepMind,2026-02-19,METR (minutos de tarea),384.1
+gemini-3.1-pro-preview-customtools,Google DeepMind,2026-02-19,SWE-bench Verified (% resuelto),75.6
+gpt-5.4-2026-03-05_high,OpenAI,2026-03-05,SWE-bench Verified (% resuelto),76.9
+gpt-5.4-2026-03-05_xhigh,OpenAI,2026-03-05,METR (minutos de tarea),341.7
+qwen3.6-plus,Alibaba,2026-03-31,SWE-bench Verified (% resuelto),57.9
+glm-5.1,Z.ai (Zhipu AI),2026-04-07,SWE-bench Verified (% resuelto),74.2
+claude-mythos-preview-early,Anthropic,2026-04-07,METR (minutos de tarea),1044.8
+claude-opus-4-7_max,Anthropic,2026-04-16,SWE-bench Verified (% resuelto),83.5
+kimi-k2.6,Moonshot,2026-04-20,SWE-bench Verified (% resuelto),76.7
+qwen3.6-max-preview,Alibaba,2026-04-20,SWE-bench Verified (% resuelto),76.7
+gpt-5.5-pre-release_xhigh,OpenAI,2026-04-23,SWE-bench Verified (% resuelto),80.6
+deepseek-v4-pro_max,DeepSeek,2026-04-24,SWE-bench Verified (% resuelto),77.6
+gemini-3.5-flash_high,Google DeepMind,2026-05-19,SWE-bench Verified (% resuelto),79.3
+qwen3.7-max,Alibaba,2026-05-19,SWE-bench Verified (% resuelto),77.3
+glm-5.2_max,Z.ai (Zhipu AI),2026-06-16,SWE-bench Verified (% resuelto),78.7
