@@ -1,0 +1,12 @@
+# Datos crudos: pesan varios GB y cada fuente se descarga de su sitio (ver data/README.md)
+data/raw/
+
+# Archivos que generan Python y Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+.vscode/
+.env
+.pytest_cache/

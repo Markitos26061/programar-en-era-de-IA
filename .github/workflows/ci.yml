@@ -1,0 +1,28 @@
+# Corre los tests y ejecuta los notebooks de análisis de punta a punta.
+# Si algún número del carrusel cambia, las tablas "Cifras del carrusel" fallan y el check queda en rojo.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt pytest
+      - name: Tests
+        run: pytest -q
+      - name: Ejecutar los notebooks 01 a 03
+        working-directory: notebooks
+        run: |
+          for nb in 01_adopcion_ia 02_mercado_laboral 03_codigo_ia; do
+            jupyter nbconvert --to notebook --execute "$nb.ipynb" --output-dir /tmp/ejecutados
+          done
